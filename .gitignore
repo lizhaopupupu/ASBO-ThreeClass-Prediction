@@ -1,0 +1,41 @@
+# Data directory
+# Do NOT upload patient data to version control.
+# Place your 00_combined.xlsx here after cloning.
+
+*.xlsx
+*.csv
+*.npz
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# Figures (generated)
+figures/*.png
+figures/*.svg
+figures/*.pdf
+figures/*.tiff
+nature_figs/
+*.png
+*.svg
+*.pdf
+*.tiff
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
