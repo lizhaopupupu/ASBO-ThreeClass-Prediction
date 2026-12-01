@@ -2,7 +2,7 @@
 
 A reproducible Python codebase for the manuscript:
 
-> **A CT Radiomics and Deep Learning Model for Preoperative Three-Class Treatment Decision in Adhesive Small Bowel Obstruction**
+> **A CT Radiomics and Deep Learning Model to Support Three Treatment Decisions in Adhesive Small Bowel Obstruction: A Retrospective Study with Case Illustration**
 
 ## Overview
 
@@ -116,10 +116,13 @@ python plot_radar.py       # Radar chart
 
 | Metric | Value |
 |--------|-------|
-| Macro-average AUC | 0.907 (95% CI: 0.891–0.923) |
-| Class 0 AUC | 0.914 |
-| Class 1 AUC | 0.813 |
-| Class 2 AUC | 0.993 |
+| Macro-average AUC | 0.910 (95% CI: 0.893–0.927) |
+| Class 0 AUC | 0.915 |
+| Class 1 AUC | 0.819 |
+| Class 2 AUC | 0.997 |
+| Sensitivity (Class 0/1/2) | 75.0% / 69.6% / 95.8% |
+| Specificity (Class 0/1/2) | 87.6% / 78.5% / 99.0% |
+| Brier score (Class 0/1/2) | 0.113 / 0.119 / 0.015 |
 
 ## Citation
 
